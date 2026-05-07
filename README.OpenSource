@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "QUIC trace format description and utilities",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "352288a06d2c83ae68b5a402b2219f4678be9f39",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/quic-trace.git@352288a06d2c83ae68b5a402b2219f4678be9f39",
+        "Description": "第三方软件quic_trace，QUIC连接事件转录格式"
+    }
+]
